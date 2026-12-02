@@ -1,0 +1,156 @@
+{
+  "detection": {
+    "5": {
+      "success": 1.0,
+      "max_err_s": 0.39999999999997726
+    },
+    "10": {
+      "success": 1.0,
+      "max_err_s": 0.39999999999997726
+    },
+    "15": {
+      "success": 0.925,
+      "max_err_s": 1.0
+    },
+    "20": {
+      "success": 0.18,
+      "max_err_s": 100.10000000000002
+    },
+    "25": {
+      "success": 0.0,
+      "max_err_s": 0.0
+    }
+  },
+  "ratings_worst_rel_err": {
+    "Refrigerator": 0.009036305073644637,
+    "Television": 0.013344680897353243,
+    "Electric kettle": 0.0011943169432514652
+  },
+  "integration": {
+    "exact": 2170.7963267948962,
+    "trapezoid": 2170.7469779611297,
+    "simpson": 2170.796330042248,
+    "trap_err_pct": -0.0022733055679804736,
+    "simp_err_pct": 1.4959264957710436e-07
+  },
+  "convergence": [
+    [
+      4,
+      31.164330618888016,
+      1.3679264953261736
+    ],
+    [
+      8,
+      7.730519416334573,
+      0.08075098451672602
+    ],
+    [
+      16,
+      1.9288968682976702,
+      0.004977314380994358
+    ],
+    [
+      32,
+      0.48199170895622956,
+      0.00031001082379589207
+    ],
+    [
+      64,
+      0.12048340798855861,
+      1.935900081662112e-05
+    ],
+    [
+      128,
+      0.030119944738999038,
+      1.2096775208192412e-06
+    ],
+    [
+      256,
+      0.00752992948400788,
+      7.560083759017289e-08
+    ]
+  ],
+  "secant": {
+    "root": 10.696938456699066,
+    "iterations": 7,
+    "exact": 10.696938456699069,
+    "history": [
+      0.0,
+      20.0,
+      7.142857142857142,
+      9.75609756097561,
+      10.831234256926953,
+      10.692518632499205,
+      10.696918352079239,
+      10.696938459722565,
+      10.696938456699066
+    ]
+  },
+  "resampling": {
+    "spline_no_filter": {
+      "all_14_events": 0.88,
+      "false_events": 20,
+      "residual_rms_w": 14.805944407481348,
+      "energy_error_pct": 0.04315861424990464
+    },
+    "spline": {
+      "all_14_events": 0.98,
+      "false_events": 0,
+      "residual_rms_w": 7.612814103397726,
+      "energy_error_pct": 0.04315861424990464
+    },
+    "linear": {
+      "all_14_events": 0.96,
+      "false_events": 0,
+      "residual_rms_w": 8.303668724147414,
+      "energy_error_pct": 0.046958735259516694
+    }
+  },
+  "offline": {
+    "events": 14,
+    "ratings": {
+      "LED lighting": 63.112471838389084,
+      "Television": 96.15550638074599,
+      "Refrigerator": 141.97233535287523,
+      "Washing machine": 479.84001121110674,
+      "Microwave oven": 1150.7336177421664,
+      "Electric kettle": 1950.7347460290173
+    },
+    "true_ratings": {
+      "LED lighting": 63.0,
+      "Refrigerator": 142.0,
+      "Television": 96.0,
+      "Washing machine": 480.0,
+      "Microwave oven": 1150.0,
+      "Electric kettle": 1950.0
+    },
+    "baseline": 79.81881859809535,
+    "residual_rms": 6.817696665321597,
+    "trapezoid_j": 1980004.6975428157,
+    "simpson_j": 1979940.7126567392,
+    "rule_diff_pct": 0.0032316566686826434,
+    "crossing_time": 2433.58181689148,
+    "secant_iterations": 4,
+    "action": "Electric kettle",
+    "energy_by_appliance_kwh": {
+      "Base load": 0.07979664670404034,
+      "LED lighting": 0.05521172536380555,
+      "Television": 0.05609071205543516,
+      "Refrigerator": 0.0710387500228646,
+      "Washing machine": 0.15194933688351717,
+      "Microwave oven": 0.0383577872580722,
+      "Electric kettle": 0.09753673730145086
+    }
+  },
+  "realtime": {
+    "action_time": 2434.0,
+    "appliance": "Electric kettle",
+    "drop_w": 1946.4598486637535,
+    "mean_ms": 0.1441060541510847,
+    "p99_ms": 0.4581369998959417,
+    "max_ms": 3.147640999941359,
+    "energy_with_kwh": 0.47131866709217124,
+    "energy_without_kwh": 0.5499583333333333,
+    "events": 14
+  }
+}
